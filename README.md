@@ -63,7 +63,7 @@ Com uma interface moderna e intuitiva, a aplicação permite:
 
 | Plataforma | Arquivo | Tamanho |
 |------------|---------|---------|
-| Windows 64-bit | [Selene-Ecommerce-Helper-v0.1.0.exe](https://github.com/Heinrick-Senna/selene-ecommerce-helper-releases/releases/latest) | ~15 MB |
+| Windows 64-bit | [Selene-Ecommerce-Helper](https://github.com/Heinrick-Senna/selene-ecommerce-helper-releases/releases/latest) | ~15 MB |
 
 </div>
 
